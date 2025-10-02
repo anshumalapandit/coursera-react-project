@@ -11,10 +11,17 @@ export const plants: Plant[] = [
   },
   {
     id: 2,
-    name: 'Fiddle Leaf Fig',
+    name: 'Snake Plant ',
     price: 65.99,
     category: 'Indoor',
-    image: 'https://images.unsplash.com/photo-1598880940371-c756e015faf1?w=400&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&h=400&fit=crop',
+  },
+    {
+    id: 7,
+    name: 'ZZ Plant',
+    price: 39.99,
+    category: 'Indoor',
+    image: 'https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=400&h=400&fit=crop',
   },
   // Succulents
   {
@@ -31,13 +38,20 @@ export const plants: Plant[] = [
     category: 'Succulent',
     image: 'https://images.unsplash.com/photo-1509587584298-0f3b3a3a1797?w=400&h=400&fit=crop',
   },
+  {
+    id: 8,
+    name: 'Echeveria',
+    price: 14.99,
+    category: 'Succulent',
+    image: 'https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=400&h=400&fit=crop',
+  },
   // Flowering Plants
   {
     id: 5,
     name: 'Peace Lily',
     price: 35.99,
     category: 'Flowering',
-    image: 'https://images.unsplash.com/photo-1593482892540-76c0ad7b1ec4?w=400&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=400&h=400&fit=crop',
   },
   {
     id: 6,
@@ -45,5 +59,12 @@ export const plants: Plant[] = [
     price: 49.99,
     category: 'Flowering',
     image: 'https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?w=400&h=400&fit=crop',
+  },
+  {
+    id: 9,
+    name: 'African Violet',
+    price: 22.99,
+    category: 'Flowering',
+    image: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=400&h=400&fit=crop',
   },
 ];

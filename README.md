@@ -1,106 +1,68 @@
-# GreenLeaf Houseplants E-Commerce
+# Greenleaf Cart Express
 
-A React + Redux e-commerce website for a premium houseplant store.
+Greenleaf Cart Express is an e-commerce backend built with Express.js, designed to manage products, users, and orders for an online store.
 
-## 🌿 Project Info
+## Features
 
-**GitHub Repository**: [https://github.com/lovable-dev/greenleaf-houseplants](https://github.com/lovable-dev/greenleaf-houseplants)
+- RESTful API for products, users, and orders
+- User authentication and authorization
+- Shopping cart management
+- Order processing
+- MongoDB integration for data persistence
 
-**URL**: https://lovable.dev/projects/307f4145-c610-4216-9485-d8dfffc196dc
+## Getting Started
 
-## 🎯 Features
+### Prerequisites
 
-- **Landing Page**: Full-screen hero with company info and call-to-action
-- **Product Listing**: 6 unique houseplants organized in 3 categories (Indoor, Succulent, Flowering)
-- **Shopping Cart**: Full cart management with quantity controls
-- **Redux State Management**: Centralized state for cart handling
-- **Responsive Design**: Mobile and desktop optimized with green plant theme
+- [Node.js](https://nodejs.org/)
+- [MongoDB](https://www.mongodb.com/)
 
-## 🛠️ Technologies
+### Installation
 
-- React 18
-- Redux Toolkit
-- React Router
-- TypeScript
-- Tailwind CSS
-- shadcn-ui components
+1. Clone the repository:
+    ```bash
+    git clone https://github.com/yourusername/greenleaf-cart-express.git
+    cd greenleaf-cart-express
+    ```
+2. Install dependencies:
+    ```bash
+    npm install
+    ```
+3. Create a `.env` file and configure your environment variables (e.g., MongoDB URI, JWT secret).
 
-## 🗂️ Redux Architecture
+4. Start the server:
+    ```bash
+    npm start
+    ```
 
-The Redux implementation includes:
-- `src/store/store.ts` - Store configuration
-- `src/store/cartSlice.ts` - Cart state management with actions and reducers
+## API Endpoints
 
-## 📦 Pages
+| Method | Endpoint           | Description               |
+|--------|--------------------|---------------------------|
+| GET    | /api/products      | List all products         |
+| POST   | /api/products      | Add a new product         |
+| GET    | /api/users         | List all users            |
+| POST   | /api/auth/login    | User login                |
+| POST   | /api/orders        | Create a new order        |
 
-1. **Landing Page** (`/`) - Hero image with company introduction
-2. **Products Page** (`/products`) - Browse all plants by category
-3. **Cart Page** (`/cart`) - Manage your shopping cart
+## Folder Structure
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/307f4145-c610-4216-9485-d8dfffc196dc) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+greenleaf-cart-express/
+├── controllers/
+├── models/
+├── routes/
+├── middleware/
+├── .env.example
+├── server.js
+└── README.md
 ```
 
-**Edit a file directly in GitHub**
+## License
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+This project is licensed under the MIT License.
 
-**Use GitHub Codespaces**
+## Author
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/307f4145-c610-4216-9485-d8dfffc196dc) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- [Anshumala Pandit](https://github.com/yourusername)
+- Inspired by Coursera React projects

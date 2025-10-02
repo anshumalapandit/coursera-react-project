@@ -1,8 +1,41 @@
-# Welcome to your Lovable project
+# GreenLeaf Houseplants E-Commerce
 
-## Project info
+A React + Redux e-commerce website for a premium houseplant store.
+
+## 🌿 Project Info
+
+**GitHub Repository**: [https://github.com/lovable-dev/greenleaf-houseplants](https://github.com/lovable-dev/greenleaf-houseplants)
 
 **URL**: https://lovable.dev/projects/307f4145-c610-4216-9485-d8dfffc196dc
+
+## 🎯 Features
+
+- **Landing Page**: Full-screen hero with company info and call-to-action
+- **Product Listing**: 6 unique houseplants organized in 3 categories (Indoor, Succulent, Flowering)
+- **Shopping Cart**: Full cart management with quantity controls
+- **Redux State Management**: Centralized state for cart handling
+- **Responsive Design**: Mobile and desktop optimized with green plant theme
+
+## 🛠️ Technologies
+
+- React 18
+- Redux Toolkit
+- React Router
+- TypeScript
+- Tailwind CSS
+- shadcn-ui components
+
+## 🗂️ Redux Architecture
+
+The Redux implementation includes:
+- `src/store/store.ts` - Store configuration
+- `src/store/cartSlice.ts` - Cart state management with actions and reducers
+
+## 📦 Pages
+
+1. **Landing Page** (`/`) - Hero image with company introduction
+2. **Products Page** (`/products`) - Browse all plants by category
+3. **Cart Page** (`/cart`) - Manage your shopping cart
 
 ## How can I edit this code?
 
